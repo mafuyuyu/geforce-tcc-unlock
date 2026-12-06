@@ -5,7 +5,7 @@
 > Document version: 2026-12 | Confirmed end-to-end on a GeForce RTX 2070
 > (switched WDDM → TCC and verified functional via CUDA)
 >
-> This is the full guide of the [geforce-tcc-unlock](../README.md) repository.
+> This is the full guide of the [geforce-tcc-unlock](../README.en.md) repository.
 > The tools live in [`tools/`](../tools).
 
 ---

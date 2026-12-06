@@ -5,7 +5,7 @@
 > 文档版本：2026-12 | 已在 GeForce RTX 2070 上实测成功
 > （从 WDDM 切入 TCC，并用 CUDA 验证可用）
 >
-> 本文是 [geforce-tcc-unlock](../README.zh-CN.md) 仓库的完整指南，
+> 本文是 [geforce-tcc-unlock](../README.md) 仓库的完整指南，
 > 工具位于 [`tools/`](../tools)。
 
 ---
