@@ -1,0 +1,14 @@
+# Local test artifacts — never commit driver binaries or signing material
+*.sys
+nvlddmkm*
+*.cer
+*.pfx
+*.pvk
+*.p12
+patch-output/
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
